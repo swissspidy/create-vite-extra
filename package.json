@@ -9,12 +9,8 @@
   },
   "files": [
     "index.js",
-    "template-*",
-    "!template-*/dist",
-    "!template-*/node_modules",
-    "!template-*/package-lock.json",
-    "!template-*/pnpm-lock.yaml",
-    "!template-*/deno.lock"
+    "template-ssr-react-streaming-ts",
+    "template-ssr-vue-streaming-ts"
   ],
   "main": "index.js",
   "engines": {
